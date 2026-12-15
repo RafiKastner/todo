@@ -1,7 +1,8 @@
 # TODO
 
 ## Menus
-- swift menus anywhere
+- swift 
+- can display only submenu
 - add to sketchybar
 
 ## Chesslang
