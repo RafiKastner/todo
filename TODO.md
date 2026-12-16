@@ -12,8 +12,11 @@
 ### TODO
 - make glow look nicer so h2 h3 are clearer
 
+### Margins (Padding?) (name wip?)
+- swift
+- select app & make it not open outside of boundaries
+
 ### Menus
-- swift 
 - can display only submenu
 - add to sketchybar
 
